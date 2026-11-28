@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Harsha 👋
 
-<!--
-**HarshavardhanPampana/HarshavardhanPampana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Grad student at **Northeastern University** focused on **cloud infrastructure** and **ML systems**.
 
-Here are some ideas to get you started:
+### 🔨 Featured work
+- **[MovieBoard](https://movieboard.click)**: community movie recommendation app on AWS. Node.js/Express + DynamoDB, custom VPC, ALB + Auto Scaling across 2 AZs, Route 53, HTTPS via ACM, AMI-based rolling deploys.
+- **Distributed RAG indexing pipeline** *(in progress)*: scaling chunking, embedding, fine-tuning and FAISS indexing across CPU cores and GPUs on an HPC cluster (Slurm), with bottleneck analysis.
+- **[AI Flashcards](https://github.com/HarshavardhanPampana/ai-flashcards)**: scrapes AI news and research updates into bite-size flashcards, built on free-tier resources only.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧰 Stack
+`AWS` `Python` `JavaScript` `Node.js` `Express` `DynamoDB` `Linux` `Slurm` `FAISS`
+
+### 📫 Reach me
+pampana.k@northeastern.edu
